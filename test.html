@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>فِضْفَاضْ | أناقتك تبدأ من راحتك</title>
+    <meta name="description" content="فِضْفَاضْ - ملابس أنيقة ومريحة تناسب إطلالتك.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- WELCOME SCREEN -->
+    <div class="welcome-screen" id="welcome-screen">
+
+        <div class="welcome-card">
+
+            <img src="images/LOGO.Png"
+                 alt="فِضْفَاضْ"
+                 class="welcome-logo">
+
+            <h1>أهلًا بيكي يا عزيزتي</h1>
+
+            <p>سعداء بوجودك في عالم فِضْفَاضْ</p>
+
+            <span class="welcome-heart">♥</span>
+
+        </div>
+
+    </div>
+
+    <div id="hearts-container"></div>
+
+    <!-- MAIN WEBSITE -->
+    <div id="main-site">
+
+        <!-- NAVBAR -->
+        <header class="navbar">
+
+            <a href="#home" class="brand-name">
+                فِضْفَاضْ
+            </a>
+
+            <nav class="nav-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#products">منتجاتنا</a>
+                <a href="#about">من نحن</a>
+                <a href="#reviews">آراء عميلاتنا</a>
+                <a href="#contact">تواصلي معنا</a>
+            </nav>
+
+            <button class="cart-button" id="cart-button">
+                سلة مشترياتي
+                <span id="cart-count">0</span>
+            </button>
+
+        </header>
+
+        <main>
+
+            <!-- HERO -->
+            <section class="hero" id="home">
+
+                <div class="hero-content">
+
+                    <p class="hero-small">
+                        أهلاً بيكي في عالمنا
+                    </p>
+
+                    <img src="images/LOGO.Png"
+                         alt="فِضْفَاضْ"
+                         class="hero-logo">
+
+                    <p class="hero-description">
+                        أناقتك تبدأ من راحتك،
+                        واختياراتك دايمًا ليها حكاية.
+                    </p>
+
+                    <a href="#products" class="main-button">
+                        اكتشفي مجموعتنا
+                    </a>
+
+                </div>
+
+                <div class="hero-decoration">♡</div>
+
+            </section>
+
+            <!-- PRODUCTS -->
+            <section class="products-section" id="products">
+
+                <div class="section-heading">
+
+                    <span>اختياراتنا ليكي</span>
+
+                    <h2>اكتشفي منتجاتنا</h2>
+
+                    <p>
+                        قطع اختارناها بعناية علشان راحتك وأناقتك.
+                    </p>
+
+                </div>
+
+                <div id="products-container" class="products-grid">
+                </div>
+
+            </section>
+
+            <!-- ABOUT -->
+            <section class="about-section" id="about">
+
+                <div class="about-content">
+
+                    <span>حكايتنا</span>
+
+                    <h2>من نحن؟</h2>
+
+                    <p>
+                        في فِضْفَاضْ، بنؤمن إن الأناقة الحقيقية
+                        تبدأ من راحتك. عشان كده اخترنالك قطع
+                        تجمع بين البساطة والاحتشام والراحة،
+                        علشان تكوني دايمًا على طبيعتك وبأجمل إطلالة.
+
+                        لأنك تستحقي تكوني مرتاحة وواثقة في كل خطوة.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <!-- REVIEWS -->
+            <section class="reviews-section" id="reviews">
+
+                <div class="section-heading">
+
+                    <span>كلام من القلب</span>
+
+                    <h2>آراء عميلاتنا</h2>
+
+                    <p>
+                        رأيك بيساعدنا نكون دايمًا أفضل.
+                    </p>
+
+                </div>
+                <div id="reviews-container" class="reviews-grid">
+                </div>
+
+                <p class="demo-note">
+                    * التقييمات المعروضة تجريبية لأغراض معاينة التصميم.
+                </p>
+
+            </section>
+
+            <!-- CONTACT -->
+            <section class="contact-section" id="contact">
+
+                <span>إحنا هنا علشانك</span>
+
+                <h2>يسعدنا تواصلك معانا</h2>
+
+                <p>
+                    عندك استفسار أو حابة تطلبي؟
+                    إحنا مستنيين رسالتك.
+                </p>
+
+                <a href="#" id="contact-whatsapp"
+                   class="main-button"
+                   target="_blank">
+                    تواصلي عبر واتساب
+                </a>
+
+            </section>
+
+        </main>
+
+        <!-- CART MODAL -->
+        <div id="cart-modal" class="cart-modal">
+
+            <div class="cart-content">
+
+                <button id="close-cart" class="close-cart">
+                    ×
+                </button>
+
+                <h2>سلة مشترياتك</h2>
+
+                <div id="cart-items"></div>
+
+                <p id="cart-total">
+                    الإجمالي: 0 جنيه
+                </p>
+
+                <button id="checkout-button" class="main-button checkout-button">
+                    إتمام الطلب عبر واتساب
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <img src="images/LOGO.Png"
+                 alt="فِضْفَاضْ"
+                 class="footer-logo">
+
+            <p>أناقتك تبدأ من راحتك</p>
+
+            <div class="footer-links">
+
+                <a href="#home">الرئيسية</a>
+                <a href="#products">منتجاتنا</a>
+                <a href="#about">من نحن</a>
+                <a href="#reviews">آراء عميلاتنا</a>
+                <a href="#contact">تواصلي معنا</a>
+
+            </div>
+
+            <p class="copyright">
+                جميع الحقوق محفوظة لِفِضْفَاضْ © 2026
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
